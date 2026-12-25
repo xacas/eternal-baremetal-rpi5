@@ -1,0 +1,13 @@
+/build/
+__pycache__/
+*.pyc
+*.o
+*.d
+*.a
+*.elf
+*.lst
+*.img
+*.hex
+*.cir
+*.map
+*~
